@@ -1,0 +1,51 @@
+# --- Videos (excluded by request) ---
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage / testing
+.coverage
+.pytest_cache/
+
+# --- Generated outputs (clustering plots overwrite on re-run) ---
+# Uncomment if you re-run the script and don't want to track the regenerated PNGs
+# 01_elbow_method.png
+# 02_silhouette_*.png
+# 03_pca_*.png
+
+# --- IDEs / editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log
